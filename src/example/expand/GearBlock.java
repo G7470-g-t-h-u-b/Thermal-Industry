@@ -8,14 +8,18 @@ import mindustry.graphics.Drawf;
 import mindustry.world.Block;
 import mindustry.world.Tile;
 import mindustry.world.draw.DrawBlock;
+import mindustry.world.meta.BlockGroup;
 
 public class GearBlock extends Block {
+
+    public int wei=10;//
     public float rotationSpeed=0;
     public DrawBlock drawer;
     public TextureRegion region;
     public TextureRegion topRegion;
     public GearBlock(String name) {
         super(name);
+        this.group= BlockGroup.valueOf("gearBlock");
     }
     public class GearBuild extends Building{
         public void draw(){

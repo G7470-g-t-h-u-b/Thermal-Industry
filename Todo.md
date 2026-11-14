@@ -66,7 +66,7 @@
 
 #### 功能
 
-- [ ] explosive(炸药)
+- [x] explosive(炸药)
 
 - [ ]
 
@@ -80,7 +80,7 @@
 
 - [x] iron-extractor(铁提取机)
 
-- [ ] rock-crusher(岩石粉碎机)
+- [x] rock-crusher(岩石粉碎机)
 
 - [ ] assembly-machine(热传导组件组装机)
 
@@ -88,7 +88,7 @@
 
 #### 炮塔
 
-- [ ] kuolei(阔雷)
+- [x] kuolei(阔雷)
 
 ## [4] 计划
 
@@ -136,7 +136,6 @@ StateEffects...
 
 <br>
 
-预计完成时间█.█年后
 
 (多配方工厂可使用后)
 

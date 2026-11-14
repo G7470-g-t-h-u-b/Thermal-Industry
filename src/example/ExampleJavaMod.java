@@ -1696,6 +1696,7 @@ public class ExampleJavaMod extends Mod{
             recoil=5;
             shake=4;
             shootSound=Sounds.shootForeshadow;
+            requirements(Category.turret,ItemStack.with(Items.titanium,120,Items.surgeAlloy,80,Items.graphite,80,ModItems.processor,50,ModItems.ferrum,80,ModItems.siliconSteel,30));
             range=8*180;
 
             ammo(Items.surgeAlloy,new RailBulletType(){{
@@ -1718,59 +1719,59 @@ public class ExampleJavaMod extends Mod{
 
             final float haloY=28f/32f*-8f;
             final DrawPart.PartProgress haloProgress = DrawPart.PartProgress.warmup;
-            drawer=new DrawTurret(){{parts.addAll(new ShapePart(){{
-                circle=true;
-                hollow=true;
-                radius=0;
-                radiusTo=16f/2f;
-                color=Pal.accent;
-                rotateSpeed=0;
-                progress=haloProgress;
-                y=haloY;
-            }},new HaloPart(){{  //=>-
-                tri=true;
-                shapes=2;
-                color=Pal.accent;
-                rotateSpeed=0;
-//                haloRotation=180;
-                radius=0;
-                radiusTo=6;
-                triLength=0;
-                triLengthTo=8*2f;//16
-                progress=haloProgress;
-                haloRadius=16;
-                haloRadiusTo=16;
-                y=haloY;
-            }},new HaloPart(){{  //<
-                tri=true;
-                shapes=2;
-                color=Pal.accent;
-//                haloRotation=180;
-                radius=0;
-                radiusTo=6;
-                rotateSpeed=0;
-                triLength=0;
-                triLengthTo=4;//8 * 0.5f
-                progress=haloProgress;
-                haloRadius=16;
-                haloRadiusTo=16;
-                y=haloY;
-                shapeRotation=180;
-            }},new HaloPart(){{//>
-                tri=true;
-                shapes=2;
-                color=Pal.accent;
-                haloRotation=180;
-                radius=0;
-                radiusTo=6;
-                rotateSpeed=0;
-                triLength=0;
-                triLengthTo=6;
-                progress=haloProgress;
-                haloRadius=16;
-                haloRadiusTo=16;
-                y=haloY;
-            }});}};
+//            drawer=new DrawTurret(){{parts.addAll(new ShapePart(){{
+//                circle=true;
+//                hollow=true;
+//                radius=0;
+//                radiusTo=16f/2f;
+//                color=Pal.accent;
+//                rotateSpeed=0;
+//                progress=haloProgress;
+//                y=haloY;
+//            }},new HaloPart(){{  //=>-
+//                tri=true;
+//                shapes=2;
+//                color=Pal.accent;
+//                rotateSpeed=0;
+////                haloRotation=180;
+//                radius=0;
+//                radiusTo=6;
+//                triLength=0;
+//                triLengthTo=8*2f;//16
+//                progress=haloProgress;
+//                haloRadius=16;
+//                haloRadiusTo=16;
+//                y=haloY;
+//            }},new HaloPart(){{  //<
+//                tri=true;
+//                shapes=2;
+//                color=Pal.accent;
+////                haloRotation=180;
+//                radius=0;
+//                radiusTo=6;
+//                rotateSpeed=0;
+//                triLength=0;
+//                triLengthTo=4;//8 * 0.5f
+//                progress=haloProgress;
+//                haloRadius=16;
+//                haloRadiusTo=16;
+//                y=haloY;
+//                shapeRotation=180;
+//            }},new HaloPart(){{//>
+//                tri=true;
+//                shapes=2;
+//                color=Pal.accent;
+////                haloRotation=180;
+//                radius=0;
+//                radiusTo=6;
+//                rotateSpeed=0;
+//                triLength=0;
+//                triLengthTo=6;
+//                progress=haloProgress;
+//                haloRadius=16;
+//                haloRadiusTo=16;
+//                y=haloY;
+//            }});}};
             ammoPerShot=10;
         }};
         ModTurrets.phantomSpirit=new ItemTurret("phantom-spirit"){{

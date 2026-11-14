@@ -4,7 +4,7 @@
 [f]:修复
 
 0.2.3a ~ 0.3.0a:{
-    <版本号修改: 0.2.3-alpha1  -> 0.2.3_b0001>
+    <版本号修改: 0.2.3-alpha1  ->  0.2.3_b0001>
     Items:
         [+]实验型爆炸物->工业炸药(alpha7)
         [+]放射性燃料组件(alpha29)(todo)
@@ -24,14 +24,15 @@
         [+]废料工厂(alpha31)
         [+]钢冶炼炉(alpha33)
         [+]掷岩(b0043)
+        [+]弧光(b0048)
         [=]寒霜特效修改(alpha1,2)
         [=]重绘金矿、锌矿贴图(alpha6)
         [=]大硅钢机itemCapacity 10->20(alpha25)
     Units:
         [+]天穹(alpha40)
     Others:
-        [+]t-o-d-o移至Todo.md(alpha30)
-        [+]更多t-o-d-o(alpha25)
+        [+]todo移至Todo.md(alpha30)
+        [+]更多todo(alpha25)
 }//
 0.2.2b:{
     Blocks:
